@@ -28,8 +28,16 @@ Also mixing string with integer values should also lead to a correct result:
 
 `"2" * 2 //result should be 4`
 
+## Content
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
+
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-/blob/master/wiki_images/Figure1.jpg)
+
+There is also a helpfull describing Note which can be found when starting "**index.html**".
+
+The results could be displayed as shown in the picture below.
+
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-/blob/master/wiki_images/Figure2.jpg)
 
 
-
-
-STILL IN WORK!
+The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
