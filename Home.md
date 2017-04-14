@@ -24,7 +24,7 @@ For a better understanding here are some js examples:
 
 `"2" | "2" //result should be 9`
 
-Also mixing string with integer values should also lead to a correct result:
+Also mixing string with integer values should lead to a correct result:
 
 `"2" * 2 //result should be 4`
 
