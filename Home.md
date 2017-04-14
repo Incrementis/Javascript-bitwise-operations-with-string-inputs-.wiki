@@ -33,7 +33,7 @@ The user interaction part should look like the content as seen below by starting
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-/blob/master/wiki_images/Figure1.jpg)
 
-There is also a helpfull describing Note which can be found when starting "**index.html**".
+There is also a helpfull describing note which can be found when starting "**index.html**".
 
 The results could be displayed as shown in the picture below.
 
