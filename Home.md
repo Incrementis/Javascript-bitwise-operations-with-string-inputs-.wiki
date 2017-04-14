@@ -22,7 +22,7 @@ For a better understanding here are some js examples:
 
 `"2" * "2" //result should be 4`
 
-`"2" | "2" //result should be 9`
+`"14" | "9" //result should be 15`
 
 Also mixing string with integer values should lead to a correct result:
 
