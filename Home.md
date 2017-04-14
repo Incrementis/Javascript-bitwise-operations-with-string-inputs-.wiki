@@ -5,7 +5,7 @@ The operand(s) will be automatically converted when using the following operator
 <br>
 <br>
 
-| Operator            | name           
+| Operator            | Name           
 | ------------------- |:--------------------:|
 | "_**~**_"           | NOT                  | 
 | "_**^**_"           | XOR                  |  
