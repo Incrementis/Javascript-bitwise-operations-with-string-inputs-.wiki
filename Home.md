@@ -20,13 +20,19 @@ On closer examination it is obvious that the last operator in the table is not a
 
 For a better understanding here are some js examples:
 
-`"2" * "2" //result should be 4`
+```javascript
+"2" * "2" //result should be 4
+```
 
-`"14" | "9" //result should be 15`
+```javascript
+"14" | "9" //result should be 15
+```
 
 Also mixing string with integer values should lead to a correct result:
 
-`"2" * 2 //result should be 4`
+```javascript
+"2" * 2 //result should be 4
+```
 
 ## Content
 The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
