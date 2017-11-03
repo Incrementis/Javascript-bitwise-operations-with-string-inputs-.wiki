@@ -1,5 +1,9 @@
 # Welcome to the Javascript-bitwise-operations-with-string-inputs- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 A convenient feature of javascript is the possibility to use some specific [bitwise operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators) with _**string**_ operand(s).
 The operand(s) will be automatically converted when using the following operators:
 <br>
