@@ -3,7 +3,7 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-overloaded-plus-operator-/wiki)|
-[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-/wiki)
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-NaN-/wiki)
 ***
 
 A convenient feature of javascript is the possibility to use some specific [bitwise operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators) with _**string**_ operand(s).
